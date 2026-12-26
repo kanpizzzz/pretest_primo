@@ -1,10 +1,10 @@
 # Merge Collections (TypeScript)
 
-Implements `merge(collection1, collection2, collection3)` to return a new ascending-sorted array of numbers without using any built-in sort functions.
+Implements `merge(collection_1, collection_2, collection_3)` to return a new ascending-sorted array of numbers without using any built-in sort functions.
 
-- `collection1`: sorted ascending
-- `collection2`: sorted ascending
-- `collection3`: sorted descending
+- `collection_1`: sorted ascending
+- `collection_2`: sorted ascending
+- `collection_3`: sorted descending
 
 ## Prerequisites
 
